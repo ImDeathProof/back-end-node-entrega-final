@@ -1,0 +1,22 @@
+{
+  "name": "back-end-node-entrega-final",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ImDeathProof/back-end-node-entrega-final.git"
+  },
+  "keywords": [],
+  "author": "Elias Garcia",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ImDeathProof/back-end-node-entrega-final/issues"
+  },
+  "homepage": "https://github.com/ImDeathProof/back-end-node-entrega-final#readme"
+}
