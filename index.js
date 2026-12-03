@@ -2,6 +2,7 @@ import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import bodyParser from "body-parser";
+import productsRouter from "./src/routes/products.routes.js";
 
 const app = express();
 
@@ -11,7 +12,9 @@ app.use(bodyParser.json());
 app.get("/", (req, res) => {
     res.json({ message: "Welcome to the API" });
 });
+
 // Rutas
+app.use("/api/products", productsRouter);
 
 
 // 404: Siempre al final, despues de todas las rutas
