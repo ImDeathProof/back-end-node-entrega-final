@@ -4,7 +4,7 @@ API REST para administrar el catálogo de productos de una tienda online. Permit
 
 Proyecto Final del curso de Back-End con Node.js de Talento Tech.
 
-🔗 **Deploy:** _(pegar acá la URL de Vercel)_
+🔗 **Deploy:** https://back-end-node-entrega-final.vercel.app
 
 ---
 
