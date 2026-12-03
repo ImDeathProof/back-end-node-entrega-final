@@ -24,6 +24,13 @@ export const getProductById = async (req, res) => {
 
 export const createProduct = async (req, res) => {
     const productData = req.body;
+    if (!productData.nombre || productData.precio === undefined || productData.stock === undefined || !productData.categoria) {
+        return res.status(400).json({ error: "Faltan campos requeridos: nombre, precio, stock, categoria" });
+    }
+
+    if (typeof productData.precio !== "number" || productData.precio < 0 || !Number.isInteger(productData.stock) || productData.stock < 0) {
+        return res.status(400).json({ error: "precio debe ser un número positivo y stock un entero positivo" });
+    }
     try {
         const newProduct = await productsService.createProduct(productData);
         res.status(201).json(newProduct);
